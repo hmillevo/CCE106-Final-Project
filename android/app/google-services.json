@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "684141463251",
+    "project_id": "sisig-express-8d9a1",
+    "storage_bucket": "sisig-express-8d9a1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:684141463251:android:a40afe131958fef0e87626",
+        "android_client_info": {
+          "package_name": "com.example.pickup"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "684141463251-puh4lb49a8u5sgojo6m4qmbglsidk8db.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.pickup",
+            "certificate_hash": "8a47fec437be3a9926ec398aebd7c1dda8a99817"
+          }
+        },
+        {
+          "client_id": "684141463251-300qj62nnd9darsuoft5ogqdna0od3gd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8g_gpI3DxkntW4DYYCl9uCyBdEL_dVVY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "684141463251-300qj62nnd9darsuoft5ogqdna0od3gd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "684141463251-karnq5ck90b9gq2dedepf7d3018i62jm.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.pickup"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
